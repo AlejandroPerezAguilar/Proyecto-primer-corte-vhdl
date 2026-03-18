@@ -1,0 +1,77 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'clk_in'
+Slack : -2.773
+TNS   : -81.078
+
+Type  : Slow 1200mV 85C Model Setup 'divfreq:gen_clk|clk_aux'
+Slack : -1.184
+TNS   : -8.598
+
+Type  : Slow 1200mV 85C Model Hold 'clk_in'
+Slack : -0.077
+TNS   : -0.077
+
+Type  : Slow 1200mV 85C Model Hold 'divfreq:gen_clk|clk_aux'
+Slack : 0.359
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk_in'
+Slack : -3.000
+TNS   : -37.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'divfreq:gen_clk|clk_aux'
+Slack : -1.000
+TNS   : -11.000
+
+Type  : Slow 1200mV 0C Model Setup 'clk_in'
+Slack : -2.436
+TNS   : -70.842
+
+Type  : Slow 1200mV 0C Model Setup 'divfreq:gen_clk|clk_aux'
+Slack : -0.966
+TNS   : -6.619
+
+Type  : Slow 1200mV 0C Model Hold 'clk_in'
+Slack : -0.084
+TNS   : -0.084
+
+Type  : Slow 1200mV 0C Model Hold 'divfreq:gen_clk|clk_aux'
+Slack : 0.313
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk_in'
+Slack : -3.000
+TNS   : -37.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'divfreq:gen_clk|clk_aux'
+Slack : -1.000
+TNS   : -11.000
+
+Type  : Fast 1200mV 0C Model Setup 'clk_in'
+Slack : -1.074
+TNS   : -29.795
+
+Type  : Fast 1200mV 0C Model Setup 'divfreq:gen_clk|clk_aux'
+Slack : -0.218
+TNS   : -0.959
+
+Type  : Fast 1200mV 0C Model Hold 'clk_in'
+Slack : -0.178
+TNS   : -0.178
+
+Type  : Fast 1200mV 0C Model Hold 'divfreq:gen_clk|clk_aux'
+Slack : 0.186
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk_in'
+Slack : -3.000
+TNS   : -39.382
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'divfreq:gen_clk|clk_aux'
+Slack : -1.000
+TNS   : -11.000
+
+------------------------------------------------------------
