@@ -1,9 +1,0 @@
-<?xml version="1.0" ?>
-<LOG_ROOT>
-	<PROJECT NAME="microproyecto1">
-		<CBX_INST_ENTRY INSTANCE_NAME="|microproyecto1|menosde35s:bloque_menos35|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_8gm.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|microproyecto1|menosde35s:bloque_menos35|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_d8m.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|microproyecto1|tiempo_exceso:bloque_exceso|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_9gm.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|microproyecto1|tiempo_exceso:bloque_exceso|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_f8m.tdf"/>
-	</PROJECT>
-</LOG_ROOT>
